@@ -1,0 +1,8 @@
+{
+  "name": "Maytime Framing",
+  "short_name": "Maytime",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }],
+  "theme_color": "#1f1d1b",
+  "background_color": "#faf7f2",
+  "display": "browser"
+}
