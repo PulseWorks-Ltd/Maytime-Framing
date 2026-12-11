@@ -261,6 +261,8 @@ address { font-style: normal; }
 .gallery-grid img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--c-tint); }
 .gallery-grid figcaption { font-size: var(--fs-sm); color: var(--c-ink-soft); padding-top: 0.5rem; }
 .gallery-grid [hidden] { display: none; }
+/* Full gallery: show the whole framed piece, never crop the frame */
+.gallery-grid--full img { object-fit: contain; background: var(--c-tint); }
 
 .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; margin-bottom: var(--space-3); }
 .chip {

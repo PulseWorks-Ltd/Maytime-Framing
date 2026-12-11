@@ -123,101 +123,105 @@
         <!-- The filter buttons need JS. Without JS they are hidden and every item shows. -->
         <ul class="filters" role="list" aria-label="Filter gallery by type" hidden>
           <li><button type="button" class="chip" data-filter="all" aria-pressed="true">All work</button></li>
-          <li><button type="button" class="chip" data-filter="shadow-boxes" aria-pressed="false">Shadow boxes</button></li>
-          <li><button type="button" class="chip" data-filter="art" aria-pressed="false">Art &amp; prints</button></li>
-          <li><button type="button" class="chip" data-filter="canvas" aria-pressed="false">Canvas</button></li>
-          <li><button type="button" class="chip" data-filter="mirrors" aria-pressed="false">Mirrors</button></li>
-          <li><button type="button" class="chip" data-filter="needlework" aria-pressed="false">Needlework</button></li>
-          <li><button type="button" class="chip" data-filter="posters" aria-pressed="false">Posters &amp; block mounts</button></li>
+          <li><button type="button" class="chip" data-filter="shadow-boxes" aria-pressed="false">Shadow boxes &amp; jerseys</button></li>
+          <li><button type="button" class="chip" data-filter="certificates" aria-pressed="false">Certificates &amp; awards</button></li>
+          <li><button type="button" class="chip" data-filter="art" aria-pressed="false">Art &amp; paintings</button></li>
+          <li><button type="button" class="chip" data-filter="materials" aria-pressed="false">Mouldings</button></li>
         </ul>
         <p class="visually-hidden" aria-live="polite" id="gallery-status"></p>
 
         <!-- IMAGES: Alt text describes what is in the photo (object, frame, mount), not keywords.
              Captions can carry light local context (e.g. suburb), but only with the customer's OK.
-             Recommended: 1200px WebP, ~100-200 KB, square crop. Keep width/height attributes. -->
+             Recommended: 1200px WebP, ~100-200 KB. Keep width/height attributes. TODO: replace the small 206px photos with full-size originals. -->
         <ul class="gallery-grid gallery-grid--full" role="list" id="gallery-list">
           <li data-category="shadow-boxes">
             <figure>
-              <!-- REPLACE IMAGE: Springbok jersey in a black shadow box (shadow-boxes) -->
-<img src="/images/placeholder.svg" alt="Signed rugby jersey framed in a deep black shadow box" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Signed jersey, Hillcrest</figcaption>
+              <img src="/images/work/hockey-jersey-medal-shadow-box.webp" alt="South African indoor hockey jersey in a black shadow box with a medal, team photo and engraved plate" width="1200" height="1200" loading="lazy" decoding="async">
+              <figcaption>Indoor hockey World Cup jersey, medal &amp; team photo</figcaption>
             </figure>
           </li>
           <li data-category="shadow-boxes">
             <figure>
-              <!-- REPLACE IMAGE: Medals with ribbon bars and citation (shadow-boxes) -->
-<img src="/images/placeholder.svg" alt="Military medals and citation framed together in a shadow box" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Family medals, Kloof</figcaption>
+              <img src="/images/work/equestrian-memorabilia-shadow-box.webp" alt="Black shadow box with an orange inner border holding a show-jumping sash, rosette, medal and photos" width="1200" height="1200" loading="lazy" decoding="async">
+              <figcaption>Show-jumping sash, rosette &amp; photos</figcaption>
+            </figure>
+          </li>
+          <li data-category="shadow-boxes">
+            <figure>
+              <img src="/images/work/signed-rugby-jersey-frame.webp" alt="Signed blue rugby jersey framed on a navy mount in a gold-toned frame" width="1200" height="927" loading="lazy" decoding="async">
+              <figcaption>Signed rugby jersey on a navy mount</figcaption>
+            </figure>
+          </li>
+          <li data-category="certificates">
+            <figure>
+              <img src="/images/work/certificate-gold-frame-double-mount.webp" alt="Certificate framed with a cream double mount in a gold-toned frame" width="1200" height="900" loading="lazy" decoding="async">
+              <figcaption>Certificate with cream double mount</figcaption>
+            </figure>
+          </li>
+          <li data-category="certificates">
+            <figure>
+              <img src="/images/work/long-service-award-certificate-frame.webp" alt="Long service award certificate with an orange mount in a black and gold frame" width="315" height="455" loading="lazy" decoding="async">
+              <figcaption>Long service award, orange mount</figcaption>
             </figure>
           </li>
           <li data-category="art">
             <figure>
-              <!-- REPLACE IMAGE: Watercolour with double mount (art) -->
-<img src="/images/placeholder.svg" alt="Watercolour landscape with a cream double mount and oak frame" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Watercolour, double mount</figcaption>
+              <img src="/images/work/paris-street-oil-painting-silver-frame.webp" alt="Oil painting of a Paris street scene in an ornate silver frame" width="206" height="206" loading="lazy" decoding="async">
+              <figcaption>Paris street scene, ornate silver frame</figcaption>
             </figure>
           </li>
           <li data-category="art">
             <figure>
-              <!-- REPLACE IMAGE: Limited-edition print in black frame (art) -->
-<img src="/images/placeholder.svg" alt="Limited-edition art print in a slim black frame with white mount" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Limited-edition print</figcaption>
-            </figure>
-          </li>
-          <li data-category="canvas">
-            <figure>
-              <!-- REPLACE IMAGE: Canvas in a floating frame (canvas) -->
-<img src="/images/placeholder.svg" alt="Stretched canvas painting in a natural wood floating frame" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Floating canvas frame</figcaption>
-            </figure>
-          </li>
-          <li data-category="canvas">
-            <figure>
-              <!-- REPLACE IMAGE: Travel canvas, stretched (canvas) -->
-<img src="/images/placeholder.svg" alt="Rolled travel canvas stretched over wooden bars, ready to hang" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Holiday canvas, stretched</figcaption>
-            </figure>
-          </li>
-          <li data-category="mirrors">
-            <figure>
-              <!-- REPLACE IMAGE: Large hallway mirror (mirrors) -->
-<img src="/images/placeholder.svg" alt="Large mirror in a wide white-washed timber frame" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Hallway mirror, Gillitts</figcaption>
-            </figure>
-          </li>
-          <li data-category="needlework">
-            <figure>
-              <!-- REPLACE IMAGE: Cross-stitch sampler (needlework) -->
-<img src="/images/placeholder.svg" alt="Counted cross-stitch sampler in a traditional wooden frame" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Cross-stitch sampler</figcaption>
-            </figure>
-          </li>
-          <li data-category="needlework">
-            <figure>
-              <!-- REPLACE IMAGE: Embroidery hoop art (needlework) -->
-<img src="/images/placeholder.svg" alt="Embroidered floral piece framed with a linen-coloured mount" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Embroidery, linen mount</figcaption>
-            </figure>
-          </li>
-          <li data-category="posters">
-            <figure>
-              <!-- REPLACE IMAGE: Vintage poster (posters) -->
-<img src="/images/placeholder.svg" alt="Vintage travel poster framed in a slim black frame" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Vintage travel poster</figcaption>
-            </figure>
-          </li>
-          <li data-category="posters">
-            <figure>
-              <!-- REPLACE IMAGE: Block-mounted photo set (posters) -->
-<img src="/images/placeholder.svg" alt="Set of three photographs block mounted with black edges" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Block-mounted photo trio</figcaption>
+              <img src="/images/work/portrait-painting-ornate-gold-frame.webp" alt="Traditional portrait painting in an ornate gold frame" width="206" height="206" loading="lazy" decoding="async">
+              <figcaption>Traditional portrait, ornate gold frame</figcaption>
             </figure>
           </li>
           <li data-category="art">
             <figure>
-              <!-- REPLACE IMAGE: Certificate framing (art) -->
-<img src="/images/placeholder.svg" alt="University degree certificate in a gold-edged frame with navy mount" width="600" height="600" loading="lazy" decoding="async">
-              <figcaption>Degree certificate</figcaption>
+              <img src="/images/work/african-village-watercolour-frame.webp" alt="Watercolour of thatched huts with a white mount in a gold-toned frame" width="206" height="206" loading="lazy" decoding="async">
+              <figcaption>Village watercolour with white mount</figcaption>
+            </figure>
+          </li>
+          <li data-category="art">
+            <figure>
+              <img src="/images/work/african-portrait-print-gold-frame.webp" alt="Portrait of a woman in a gold headdress with a black mount and gold frame" width="206" height="206" loading="lazy" decoding="async">
+              <figcaption>Portrait print, black mount &amp; gold frame</figcaption>
+            </figure>
+          </li>
+          <li data-category="art">
+            <figure>
+              <img src="/images/work/lion-artwork-silver-frame.webp" alt="Lion artwork in a brushed silver frame" width="206" height="206" loading="lazy" decoding="async">
+              <figcaption>Lion artwork, silver frame</figcaption>
+            </figure>
+          </li>
+          <li data-category="art">
+            <figure>
+              <img src="/images/work/farmhouse-painting-white-frame.webp" alt="Colourful farmhouse painting with a white mount in a white frame" width="206" height="206" loading="lazy" decoding="async">
+              <figcaption>Farmhouse painting, white frame &amp; mount</figcaption>
+            </figure>
+          </li>
+          <li data-category="art">
+            <figure>
+              <img src="/images/work/wine-still-life-painting-frame.webp" alt="Still-life painting of red wine and grapes in a dark wood frame" width="206" height="206" loading="lazy" decoding="async">
+              <figcaption>Wine still life, dark wood frame</figcaption>
+            </figure>
+          </li>
+          <li data-category="art">
+            <figure>
+              <img src="/images/work/mixed-media-artwork-gold-frame.webp" alt="Textured mixed-media artwork with a cream mount in a gold-toned frame" width="206" height="206" loading="lazy" decoding="async">
+              <figcaption>Mixed-media artwork, cream mount</figcaption>
+            </figure>
+          </li>
+          <li data-category="art">
+            <figure>
+              <img src="/images/work/village-scene-artwork-gold-frame.webp" alt="Village scene on a black background with a grey mount in a gold-toned frame" width="206" height="206" loading="lazy" decoding="async">
+              <figcaption>Village scene on black, gold frame</figcaption>
+            </figure>
+          </li>
+          <li data-category="materials">
+            <figure>
+              <img src="/images/work/frame-moulding-corner-samples.webp" alt="Selection of wooden and metallic frame moulding corner samples" width="206" height="206" loading="lazy" decoding="async">
+              <figcaption>Some of our moulding samples</figcaption>
             </figure>
           </li>
         </ul>
