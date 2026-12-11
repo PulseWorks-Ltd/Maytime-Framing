@@ -306,78 +306,123 @@
   </header>
 
   <main id="main">
+    <!-- ICON SPRITE (homepage). Inline SVG icons: no icon-font download, crisp at any size.
+         Use with: <svg class="icon" aria-hidden="true"><use href="#i-NAME"/></svg> -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.1 7-12a7 7 0 0 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></symbol>
+      <symbol id="i-ruler" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="1.5"/><path d="M6 7v4M10 7v3M14 7v4M18 7v3"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8z"/><path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8z"/></symbol>
+      <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v10h16V10"/><path d="M2 10l2-6h16l2 6z"/><path d="M10 20v-5h4v5"/></symbol>
+      <symbol id="i-frame" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/><path d="M3 3l4 4M21 3l-4 4M3 21l4-4M21 21l-4-4"/></symbol>
+      <symbol id="i-canvas" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"/><path d="M3 16l5-5 4 4 3-3 6 6"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-stitch" viewBox="0 0 24 24"><path d="M5 5l4 4M9 5L5 9M15 5l4 4M19 5l-4 4M5 15l4 4M9 15l-4 4M15 15l4 4M19 15l-4 4"/></symbol>
+      <symbol id="i-mirror" viewBox="0 0 24 24"><ellipse cx="12" cy="10" rx="6" ry="8"/><path d="M12 18v4M8 22h8M9.5 6.5l2-2"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+      <symbol id="i-corners" viewBox="0 0 24 24"><path d="M4 20V4h16"/><path d="M8 20V8h12"/><path d="M12 20v-8h8"/></symbol>
+      <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h4"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+    </svg>
 
-    <!-- HERO: The only H1 on the page carries the main local keyword phrase. -->
+    <!-- HERO: The only H1 on the page carries the main local keyword phrase ("custom picture framing" + "Kloof"). -->
     <section class="hero">
       <div class="container hero__inner">
         <div class="hero__copy">
-          <p class="eyebrow">Maytime Centre, Kloof</p>
-          <h1>Custom Picture Framing in Kloof, Made with Care</h1>
-          <p class="lead">From family photos and original art to medals, sports jerseys and needlework, we design and make frames by hand for homes and businesses across Kloof, Hillcrest, the Upper Highway and greater Durban.</p>
+          <!-- TODO: Once you have Google reviews, the design's "4.9 Google rated" badge can go here. Only show the real, current rating. -->
+          <p class="pill"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"/></svg> Owner-run · Maytime Centre, Kloof</p>
+          <h1>Custom Picture Framing, Handcrafted in Kloof</h1>
+          <p class="lead">From treasured family photographs and fine art to marathon medals and mirrors, Mike helps you choose the right frame, mount and glass, made to measure in our Maytime Centre workshop.</p>
           <div class="btn-row">
             <a class="btn btn--primary" href="/contact/#quote">Get a free quote</a>
-            <a class="btn btn--whatsapp" href="https://wa.me/27786700613?text=Hi%20Maytime%20Framing%2C%20I%27d%20like%20a%20framing%20quote." rel="noopener">WhatsApp us a photo</a>
+            <a class="btn btn--whatsapp" href="https://wa.me/27786700613?text=Hi%20Maytime%20Framing%2C%20I%27d%20like%20a%20framing%20quote." rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg> WhatsApp Mike</a>
           </div>
-          <p class="hero__note">Or simply <a href="/contact/">bring your piece in</a>. We'll help you choose the right moulding, mount and glass.</p>
+          <ul class="hero__facts" role="list">
+            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"/></svg> Shop 3a, Maytime Centre, Charles Way</li>
+            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone"/></svg> <a href="tel:+27317643822">031 764 3822</a></li>
+          </ul>
         </div>
-        <div class="hero__media">
-          <!-- Performance: The hero image is the largest element on screen, so it loads eagerly with high priority. All other images are lazy-loaded. -->
-          <!-- REPLACE IMAGE: hero photo, framed work in the shop, portrait ~900x1100, WebP -->
-<img src="/images/placeholder.svg" alt="Framed artwork on display in the Maytime Framing shop in Kloof" width="900" height="1100" fetchpriority="high" decoding="async">
-        </div>
+        <!-- Performance: The hero image is the largest element on screen, so it loads eagerly with high priority. All other images are lazy-loaded. -->
+        <figure class="hero__media framed">
+          <!-- REPLACE IMAGE: oak and walnut frame corner samples beside a framed print on the workbench, portrait ~900x1100, WebP -->
+          <img src="/images/placeholder.svg" alt="Natural oak and walnut picture frame corner samples beside a framed botanical print on Mike's workbench" width="900" height="1100" fetchpriority="high" decoding="async">
+          <span class="hero__badge">Made to measure</span>
+          <figcaption>Timber mouldings, mounts &amp; glass options</figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- TRUST STRIP: quick reassurance points. -->
+    <!-- TRUST BAR: quick reassurance points. -->
     <section class="trust" aria-label="Why customers choose us">
       <ul class="container trust__list" role="list">
-        <li><strong>Made to measure</strong><span>Every frame cut to your piece</span></li>
-        <li><strong>Owner on site</strong><span>Talk directly to Mike</span></li>
-        <li><strong>Glass options</strong><span>Anti-reflective &amp; UV protection</span></li>
-        <li><strong>Local &amp; friendly</strong><span>Easy parking at the Maytime Centre</span></li>
+        <li><span class="trust__icon"><svg class="icon" aria-hidden="true"><use href="#i-ruler"/></svg></span><div><strong>Made to measure</strong><span>Every frame cut and joined to fit your piece exactly.</span></div></li>
+        <li><span class="trust__icon"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></span><div><strong>Owner on site</strong><span>Deal directly with Mike, from first chat to collection.</span></div></li>
+        <!-- TODO: CONFIRM glass specs (supplier, % glare reduction, UV filtering) before adding specific figures here. -->
+        <li><span class="trust__icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg></span><div><strong>Art glass options</strong><span>Anti-reflective and UV-protective glazing available.</span></div></li>
+        <li><span class="trust__icon"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg></span><div><strong>Local in Kloof</strong><span>Parking at the Maytime Centre, handy for the Upper Highway.</span></div></li>
       </ul>
     </section>
 
     <section class="section" aria-labelledby="services-title">
       <div class="container">
         <header class="section__head">
-          <h2 id="services-title">Framing services</h2>
-          <p>Whatever you're framing, we'll recommend a finish that protects it and suits your space.</p>
+          <p class="eyebrow">Our craft</p>
+          <h2 id="services-title">Custom Framing &amp; Mounting Services</h2>
+          <p>Whether you're preserving an heirloom, stretching a canvas or framing a bathroom mirror, every project is made in-house with care.</p>
         </header>
-      <ul class="card-grid" role="list">
-        <li class="card">
-          <h3 class="card__title"><a href="/services/custom-picture-framing/">Custom Picture Framing</a></h3>
-          <p>Made-to-measure frames for art, prints and photos, including classic traditional mouldings.</p>
-        </li>
-        <li class="card">
-          <h3 class="card__title"><a href="/services/shadow-box-framing/">Shadow Box Framing</a></h3>
-          <p>Deep frames for medals, sports jerseys, memorabilia and 3D keepsakes.</p>
-        </li>
-        <li class="card">
-          <h3 class="card__title"><a href="/services/canvas-stretching/">Canvas Stretching & Framing</a></h3>
-          <p>Canvas stretched tight over wooden stretcher bars, with or without a floating frame.</p>
-        </li>
-        <li class="card">
-          <h3 class="card__title"><a href="/services/block-mounting/">Block Mounting</a></h3>
-          <p>Prints mounted on solid board for a clean, frameless look.</p>
-        </li>
-        <li class="card">
-          <h3 class="card__title"><a href="/services/mirror-framing/">Mirror Framing</a></h3>
-          <p>New mirrors made to size or existing mirrors reframed.</p>
-        </li>
-        <li class="card">
-          <h3 class="card__title"><a href="/services/poster-framing/">Poster Framing</a></h3>
-          <p>Affordable, smart framing for posters, maps and large prints.</p>
-        </li>
-        <li class="card">
-          <h3 class="card__title"><a href="/services/art-glass/">Art Glass: Anti-Reflective & UV</a></h3>
-          <p>Glazing that cuts glare and helps protect your artwork from fading.</p>
-        </li>
-        <li class="card">
-          <h3 class="card__title"><a href="/services/needlework-framing/">Cross-Stitch & Embroidery Framing</a></h3>
-          <p>Careful lacing and framing for needlework, tapestry and textiles.</p>
-        </li>
-      </ul>
+        <!-- SEO: Each card links to its own service page (internal linking spreads ranking signals). -->
+        <ul class="card-grid" role="list">
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-frame"/></svg></span>
+            <h3 class="card__title"><a href="/services/custom-picture-framing/">Custom Picture Framing</a></h3>
+            <!-- TODO: CONFIRM whether acid-free mount board is offered; if so, mention it here. -->
+            <p>Timber and metal mouldings paired with the right mount for original artworks, photographs and prints.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></span>
+            <h3 class="card__title"><a href="/services/shadow-box-framing/">Shadow Box Framing</a></h3>
+            <p>Deep-profile frames for Comrades medals, signed sports jerseys and 3D keepsakes.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-canvas"/></svg></span>
+            <h3 class="card__title"><a href="/services/canvas-stretching/">Canvas Stretching</a></h3>
+            <p>Rolled canvases hand-stretched taut over timber bars, with optional floating tray frames.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+            <h3 class="card__title"><a href="/services/block-mounting/">Block Mounting</a></h3>
+            <p>Clean, frameless mounting onto rigid board for maps, posters and photography.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg></span>
+            <h3 class="card__title"><a href="/services/art-glass/">Art Glass &amp; UV Care</a></h3>
+            <p>Specialist glass that cuts glare, keeps colours true and helps block fading UV light.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-stitch"/></svg></span>
+            <h3 class="card__title"><a href="/services/needlework-framing/">Cross Stitch &amp; Tapestry</a></h3>
+            <p>Embroidery and needlework carefully squared and stretched, with no glue on your stitching.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-mirror"/></svg></span>
+            <h3 class="card__title"><a href="/services/mirror-framing/">Mirror Framing</a></h3>
+            <!-- TODO: CONFIRM whether bevelled mirrors are available; if so, mention them here. -->
+            <p>Custom-sized mirrors framed to suit your entrance hall, bathroom or living room.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></span>
+            <h3 class="card__title"><a href="/services/poster-framing/">Posters &amp; Certificates</a></h3>
+            <p>Crisp, well-proportioned frames for degrees, travel posters and gallery prints at fair local prices.</p>
+          </li>
+        </ul>
         <p class="section__more"><a class="link-arrow" href="/services/">See all framing services</a></p>
       </div>
     </section>
@@ -385,29 +430,35 @@
     <section class="section section--tint" aria-labelledby="process-title">
       <div class="container">
         <header class="section__head">
-          <h2 id="process-title">How custom framing works</h2>
+          <p class="eyebrow">Simple &amp; low-risk</p>
+          <h2 id="process-title">How Custom Framing Works</h2>
+          <p>No guesswork or pushy upselling. Just straightforward advice and a clear quote before we cut a single corner.</p>
         </header>
         <!-- EXPAND LATER: A dedicated /framing-process/ page with photos of each step. -->
         <ol class="steps">
-          <li><h3>Bring it in or send a photo</h3><p>Visit us in Kloof, or WhatsApp a photo with rough measurements for a ballpark price.</p></li>
-          <li><h3>Choose your design</h3><p>We'll lay out moulding samples, mount colours and glass options beside your piece so you can see the result before we make it.</p></li>
-          <li><h3>We make it by hand</h3><p>Your frame is cut, joined, mounted and finished in our workshop. <!-- TODO: CONFIRM typical turnaround time --></p></li>
-          <li><h3>Collect and hang</h3><p>We'll let you know when it's ready. It goes home finished, with hanging hardware fitted.</p></li>
+          <li><svg class="icon step__icon" aria-hidden="true"><use href="#i-camera"/></svg><h3>Bring it in or WhatsApp</h3><p>Drop into the Maytime Centre, or send a quick photo and rough size on WhatsApp for an initial estimate.</p></li>
+          <li><svg class="icon step__icon" aria-hidden="true"><use href="#i-corners"/></svg><h3>Pick moulding &amp; glass</h3><p>Lay corner samples and mounts next to your artwork at the counter, so you can see the match.</p></li>
+          <li><svg class="icon step__icon" aria-hidden="true"><use href="#i-receipt"/></svg><h3>Approve a clear quote</h3><p>You get a clear price and a collection date up front, tailored to your budget. <!-- TODO: CONFIRM typical turnaround time --></p></li>
+          <li><svg class="icon step__icon" aria-hidden="true"><use href="#i-check"/></svg><h3>Handcrafted &amp; ready</h3><p>Made in our Kloof workshop and fitted with hanging hardware, ready to go straight on the wall.</p></li>
         </ol>
       </div>
     </section>
 
     <section class="section" aria-labelledby="about-title">
       <div class="container split">
-        <div class="split__media">
-          <!-- REPLACE IMAGE: portrait of Mike in the workshop -->
-<img src="/images/placeholder.svg" alt="Mike, owner of Maytime Framing, at the workbench in the Kloof shop" width="800" height="900" loading="lazy" decoding="async">
-        </div>
+        <figure class="split__media framed">
+          <!-- REPLACE IMAGE: Mike inspecting a mitred frame corner at the workbench -->
+          <img src="/images/placeholder.svg" alt="Mike inspecting a mitred timber frame corner at the Maytime Framing workbench in Kloof" width="800" height="900" loading="lazy" decoding="async">
+        </figure>
         <div class="split__copy">
-          <h2 id="about-title">A neighbourhood framer you can talk to</h2>
-          <p>Maytime Framing is a small, owner-run framing shop in the Maytime Centre on Charles Way, Kloof. Mike took over the business in March 2021 and works with every customer personally, from first measurements through to the finished frame.</p>
-          <p>Many of our customers come from just down the road in Kloof, Hillcrest and Gillitts, and others travel in from Pinetown, Westville and Durban North for the personal service.</p>
-          <a class="link-arrow" href="/about/">Read our story</a>
+          <p class="eyebrow">Your local framer</p>
+          <h2 id="about-title">Personal Craftsmanship at Maytime Centre</h2>
+          <p>A good frame does more than protect a picture; it quietly lifts the whole room. At Maytime Framing you're never handed off to a call centre or a junior sales clerk. You speak directly with Mike, who took over the business in March 2021 and measures, cuts and finishes your work right here in Kloof.</p>
+          <p>We take the time to get the proportions, mount widths and glass right, whether you're framing a child's drawing or a treasured South African landscape.</p>
+          <div class="btn-row">
+            <a class="btn btn--outline" href="/contact/">Ask Mike a question <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--text" href="/about/">Read our story</a>
+          </div>
         </div>
       </div>
     </section>
@@ -415,18 +466,45 @@
     <section class="section section--tint" aria-labelledby="gallery-title">
       <div class="container">
         <header class="section__head">
-          <h2 id="gallery-title">Recent framing work</h2>
-          <p>A small selection of pieces framed for customers around the Upper Highway.</p>
+          <p class="eyebrow">From the workbench</p>
+          <h2 id="gallery-title">Recent Framed Pieces</h2>
+          <p>A glimpse of recent shadow boxes, stretched canvases and art-glass work for Upper Highway homes.</p>
         </header>
-        <ul class="gallery-grid" role="list">
-          <li><figure><!-- REPLACE IMAGE: shadow box, jersey -->
-<img src="/images/placeholder.svg" alt="Rugby jersey framed in a deep black shadow box" width="600" height="600" loading="lazy" decoding="async"><figcaption>Signed rugby jersey in a shadow box</figcaption></figure></li>
-          <li><figure><!-- REPLACE IMAGE: watercolour, oak frame -->
-<img src="/images/placeholder.svg" alt="Watercolour painting framed with a white mount and oak frame" width="600" height="600" loading="lazy" decoding="async"><figcaption>Watercolour with oak frame</figcaption></figure></li>
-          <li><figure><!-- REPLACE IMAGE: medals shadow box -->
-<img src="/images/placeholder.svg" alt="Military medals arranged and framed in a shadow box" width="600" height="600" loading="lazy" decoding="async"><figcaption>Family medals, shadow box</figcaption></figure></li>
-          <li><figure><!-- REPLACE IMAGE: cross-stitch -->
-<img src="/images/placeholder.svg" alt="Cross-stitch sampler framed in a traditional wooden frame" width="600" height="600" loading="lazy" decoding="async"><figcaption>Cross-stitch sampler</figcaption></figure></li>
+        <!-- TODO: These three are EXAMPLE projects. Replace each with a real recent job (photo, title, short description) before launch. -->
+        <ul class="work-grid" role="list">
+          <li>
+            <article class="work-card">
+              <!-- REPLACE IMAGE: medals shadow box -->
+              <img src="/images/placeholder.svg" alt="Deep charcoal oak shadow box framing Comrades marathon medals and a race number" width="800" height="600" loading="lazy" decoding="async">
+              <div class="work-card__body">
+                <p class="tag">Shadow box</p>
+                <h3>Marathon Medals &amp; Race Vest</h3>
+                <p>Deep charcoal oak profile with an off-white backing.</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="work-card">
+              <!-- REPLACE IMAGE: watercolour in ash frame -->
+              <img src="/images/placeholder.svg" alt="Watercolour landscape framed in natural ash wood with a wide mount and anti-reflective glass" width="800" height="600" loading="lazy" decoding="async">
+              <div class="work-card__body">
+                <p class="tag">Art glass &amp; mount</p>
+                <h3>Watercolour in Natural Ash</h3>
+                <p>Wide mount, glazed with anti-reflective art glass.</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="work-card">
+              <!-- REPLACE IMAGE: canvas in floating tray frame -->
+              <img src="/images/placeholder.svg" alt="Textured coastal acrylic canvas stretched and set inside a slim charcoal floating tray frame" width="800" height="600" loading="lazy" decoding="async">
+              <div class="work-card__body">
+                <p class="tag">Canvas &amp; tray frame</p>
+                <h3>Stretched Coastal Acrylic</h3>
+                <p>Hand-stretched canvas in a slim charcoal floating tray frame.</p>
+              </div>
+            </article>
+          </li>
         </ul>
         <p class="section__more"><a class="link-arrow" href="/gallery/">View the full gallery</a></p>
       </div>
@@ -441,11 +519,33 @@
     </section>
     -->
 
+    <!-- LOCAL SEO: names the suburbs we serve in natural sentences + a visible list. -->
     <section class="section" aria-labelledby="local-title">
-      <div class="container prose">
-        <h2 id="local-title">Picture framing for Kloof, Hillcrest &amp; the Upper Highway</h2>
-        <p>We're centrally placed in Kloof, a few minutes from Hillcrest, Gillitts, Forest Hills and Waterfall, and an easy drive from Pinetown, Westville and Durban via the M13. Whether you've brought home a canvas from a trip, inherited a family heirloom or want a team shirt on the office wall, you'll get honest advice and a frame that's built to last.</p>
-        <p>Not sure what you need? <a href="/faq/">Read our framing FAQ</a> or <a href="/contact/">get in touch</a>. We're always happy to help.</p>
+      <div class="container areas-grid">
+        <div>
+          <header class="section__head">
+            <p class="eyebrow">Upper Highway &amp; Durban</p>
+            <h2 id="local-title">Custom Picture Framing Across Kloof &amp; Surrounds</h2>
+          </header>
+          <div class="prose">
+            <p>Based at the Maytime Centre on Charles Way in Kloof, we frame for homeowners, artists, interior decorators and schools across the Upper Highway and greater Durban.</p>
+            <p>We're a few minutes from Hillcrest, Gillitts, Forest Hills and Waterfall, and an easy drive from Pinetown, Westville and Durban North. Not sure what you need? <a href="/faq/">Read our framing FAQ</a>.</p>
+          </div>
+          <ul class="area-list" role="list" aria-label="Areas we serve">
+            <li>Kloof</li><li>Gillitts</li><li>Hillcrest</li><li>Waterfall</li><li>Winston Park</li><li>Everton</li><li>Forest Hills</li><li>Botha's Hill</li><li>Pinetown</li><li>Westville</li><li>Durban North</li>
+          </ul>
+        </div>
+        <div class="visit-box">
+          <h3>Visit the Kloof workshop</h3>
+          <ul class="visit-list" role="list">
+            <!-- TODO: CONFIRM parking / landmark directions (e.g. "just off the M13") and add them here. -->
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Shop 3a, Maytime Centre, Charles Way, Kloof, 3610</span></li>
+            <!-- TODO: CONFIRM hours. Keep in sync with the footer, Contact page and schema. -->
+            <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Mon to Fri 08:30 to 17:00 · Sat 08:30 to 12:30</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg><span><strong>Load-shedding:</strong> if the landline (<a href="tel:+27317643822">031 764 3822</a>) is unreachable, WhatsApp or call Mike on <a href="tel:+27786700613">078 670 0613</a>.</span></li>
+          </ul>
+          <a class="btn btn--primary btn--block" href="/contact/">Directions &amp; hours</a>
+        </div>
       </div>
     </section>
 
@@ -455,12 +555,12 @@
   <section class="cta-band" aria-labelledby="cta-band-title">
     <div class="container cta-band__inner">
       <div>
-        <h2 id="cta-band-title" class="cta-band__title">Have something special to frame?</h2>
-        <p>Bring it into the shop at the Maytime Centre in Kloof, or send us a photo on WhatsApp for a quick quote.</p>
+        <h2 id="cta-band-title" class="cta-band__title">Ready to Frame Something Special?</h2>
+        <p>Send a photo of your piece on WhatsApp for a fast estimate, or pop into the Maytime Centre in Kloof to look at frame samples with Mike.</p>
       </div>
       <div class="btn-row">
-        <a class="btn btn--whatsapp" href="https://wa.me/27786700613?text=Hi%20Maytime%20Framing%2C%20I%27d%20like%20a%20framing%20quote." rel="noopener">WhatsApp a photo</a>
-        <a class="btn btn--dark" href="/contact/#quote">Request a quote</a>
+        <a class="btn btn--whatsapp" href="https://wa.me/27786700613?text=Hi%20Maytime%20Framing%2C%20I%27d%20like%20a%20framing%20quote." rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg> WhatsApp 078 670 0613</a>
+        <a class="btn btn--dark" href="tel:+27317643822"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> Call 031 764 3822</a>
       </div>
     </div>
   </section>
