@@ -88,11 +88,13 @@ To replace one, change only the `src`, and keep the `width`/`height` numbers in 
 - **Loading:** only the top image on each page loads immediately. Everything else has `loading="lazy"`.
 - **Photos to take:** the shopfront and signage (helps people find you), Mike at work, the moulding sample wall, close-ups of corners and mounts, before/after shots, and 3–5 photos per service.
 - **Social share image:** `images/og-default.jpg` is a simple generated placeholder. Replace it with a 1200×630 photo of great framed work.
-- **Logo:** `images/logo.svg` and `favicon.svg` are simple placeholders. Replace them with the real logo.
+- **Logo:** `images/logo.png` is the original square logo, used for Google and social media. `images/logo-header.png` is the same logo with the empty space trimmed, used in the header. If you get a version with a transparent background (or an SVG) from your designer, swap it in for a sharper result.
 
 ## Design notes
 
-- **Palette:** warm linen background, charcoal text, and a refined **dusty rose** (`#a3445d`) that keeps the existing pink accent in a more premium, accessible shade. WhatsApp green is darkened so white text on it is readable. All colours live at the top of `css/main.css` as variables, so you change them in one place.
+- **Palette:** the Maytime brand colours. **Brand pink `#F430AC`** (exact match) is used for buttons, the call-to-action band, section accent bars, card borders and step numbers. **Brand grey `#4D4D4D`** (the logo background) is used for the header, so the logo blends in. Backgrounds are clean neutral whites and light greys, like gallery walls.
+  - *Accessibility rule:* bright pink is only used as a **background or accent**, with near-black text on it. Small pink **text** (links, labels) uses a deeper pink, `#B3127A`, because `#F430AC` text on white is too faint to read (it fails accessibility contrast checks). WhatsApp green is darkened so white text on it is readable.
+  - All colours live at the top of `css/main.css` as variables, so you change them in one place.
 - **Fonts:** system fonts (serif headings, sans-serif body), so nothing extra downloads. If you want a brand font later, self-host one WOFF2 file.
 - **Mobile:** menu button, 48 px tap targets, and a sticky WhatsApp button on every page.
 
